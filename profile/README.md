@@ -1,0 +1,44 @@
+<p align="center">
+  <a href="https://skopx.com">
+    <img src="https://skopx.com/logo-light.png" alt="Skopx" width="180" />
+  </a>
+</p>
+
+<h3 align="center">Your Entire Work Stack. One AI Brain.</h3>
+
+<p align="center">
+  Skopx is a conversational AI analytics platform that connects 47+ business tools<br/>
+  and lets teams ask questions in plain English. From data analysis to project management,<br/>
+  one platform replaces your entire BI stack.
+</p>
+
+<p align="center">
+  <a href="https://skopx.com"><img src="https://img.shields.io/badge/Website-skopx.com-F97316?style=flat-square" alt="Website" /></a>
+  <a href="https://skopx.com/pricing"><img src="https://img.shields.io/badge/Get_Started-$16/seat/mo-000000?style=flat-square" alt="Pricing" /></a>
+  <a href="https://skopx.com/docs"><img src="https://img.shields.io/badge/Docs-skopx.com/docs-blue?style=flat-square" alt="Docs" /></a>
+  <a href="https://skopx.com/consulting/advisory"><img src="https://img.shields.io/badge/Advisory-Consulting-purple?style=flat-square" alt="Advisory" /></a>
+</p>
+
+---
+
+### Open Source from Skopx
+
+| Repository | Description |
+|---|---|
+| **[AI Agents Directory](https://github.com/skopx/ai-agents)** | 10,269 AI agents, 91M+ stars, 123 languages. The most comprehensive open-source AI agent dataset. |
+| **[AI Tools Directory](https://github.com/skopx/AI-tools)** | 67,950 AI tools, 49M+ stars, 281 languages. The largest open-source AI tools directory on GitHub. |
+| **[Conversational Analytics](https://github.com/skopx/conversational-analytics)** | Research and resources on conversational analytics, natural language querying, and AI-powered BI. |
+
+### What We Build
+
+**Platform**: Connect databases, Slack, GitHub, Jira, Notion, ClickUp, Gmail, HubSpot, and 40+ more tools. Ask questions in plain English. Get instant, source-backed answers.
+
+**Agents**: Document generation, QA testing, data analysis, browser automation, and custom AI agents for any workflow.
+
+**Consulting**: AI strategy, implementation, and transformation for enterprise and government.
+
+### Connect
+
+<a href="https://skopx.com">Website</a> · <a href="https://www.linkedin.com/company/skopx/">LinkedIn</a> · <a href="https://x.com/skopx_">X</a> · <a href="https://www.reddit.com/r/skopx_/">Reddit</a> · <a href="https://www.tiktok.com/@skopx_">TikTok</a> · <a href="https://www.youtube.com/@skopx_AI">YouTube</a> · <a href="https://www.instagram.com/skopx_">Instagram</a>
+
+<sub>Arlington, Virginia, United States · team@skopx.com</sub>
