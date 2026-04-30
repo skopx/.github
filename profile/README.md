@@ -25,15 +25,25 @@
 
 | Repository | Description |
 |---|---|
-| **[AI Agents Directory](https://github.com/skopx/ai-agents)** | 10,269 AI agents, 91M+ stars, 123 languages. The most comprehensive open-source AI agent dataset. |
-| **[AI Tools Directory](https://github.com/skopx/AI-tools)** | 67,950 AI tools, 49M+ stars, 281 languages. The largest open-source AI tools directory on GitHub. |
-| **[Conversational Analytics](https://github.com/skopx/conversational-analytics)** | Research and resources on conversational analytics, natural language querying, and AI-powered BI. |
+| **[AI Tools Directory](https://github.com/skopx/AI-tools)** | 67,950 AI tools, 49M+ stars, 281 languages |
+| **[AI Agents Directory](https://github.com/skopx/ai-agents)** | 10,269 AI agents, 91M+ stars, 123 languages |
+| **[Generative AI Landscape](https://github.com/skopx/generative-ai-landscape)** | Complete 2026 ecosystem map with 100+ tools |
+| **[AI Glossary](https://github.com/skopx/ai-glossary)** | 200+ AI terms explained in plain English |
+| **[AI Prompts Library](https://github.com/skopx/ai-prompts-library)** | 200+ business analytics prompts by category |
+| **[AI Use Cases](https://github.com/skopx/ai-use-cases)** | 100+ enterprise AI use cases by department |
+| **[AI Tech Stack](https://github.com/skopx/ai-tech-stack)** | Complete guide to building enterprise AI infrastructure |
+| **[AI Integration Guide](https://github.com/skopx/ai-integration-guide)** | How to connect AI to 20+ business tools |
+| **[Business Automation Templates](https://github.com/skopx/business-automation-templates)** | 50+ workflow automation templates |
+| **[AI SEO Keywords](https://github.com/skopx/ai-seo-keywords)** | 92 curated AI/analytics keywords with Ahrefs data |
+| **[AI for Healthcare](https://github.com/skopx/ai-for-healthcare)** | Healthcare AI implementation guide |
+| **[AI Resources](https://github.com/skopx/ai-resources)** | Central hub for all Skopx content |
+| **[Conversational Analytics](https://github.com/skopx/conversational-analytics)** | Research on conversational analytics and NL querying |
 
 ### What We Build
 
 **Platform**: Connect databases, Slack, GitHub, Jira, Notion, ClickUp, Gmail, HubSpot, and 40+ more tools. Ask questions in plain English. Get instant, source-backed answers.
 
-**Agents**: Document generation, QA testing, data analysis, browser automation, and custom AI agents for any workflow.
+**Agents**: Document generation, QA testing, data analysis, browser automation, and custom AI agents.
 
 **Consulting**: AI strategy, implementation, and transformation for enterprise and government.
 
